@@ -31,7 +31,7 @@ Once you've successfully installed Taiga start a web browser and point it to `ht
 
 If you cannot authenticate, probably is that the API_NAME has not been set properly.
 
-There is another script `run.sh` that you can use to start your taiga containers once the installation has been succesful. You don't have to run it after the setup, just after stopping the containers.
+There is another script `run.sh` that you can use to start your taiga containers once the installation has been successful. You don't have to run it after the setup, just after stopping the containers.
 
 ### Postgresql
 
